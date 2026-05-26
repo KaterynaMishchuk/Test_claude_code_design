@@ -1,0 +1,30 @@
+# Build / archives
+*.zip
+*.tar.gz
+*.rar
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env
+.env
+.env.local
+.env*.local
+
+# Node
+node_modules/
+
+# Claude local settings (keep launch.json, ignore local overrides)
+.claude/settings.local.json
